@@ -29,11 +29,11 @@
 
 #### Learnings
 - Key insights, techniques, or concepts explored.
-> Actors and their behaviors
-> Sprites/models/armatures and their differences
-> How perception is information an actor is allowed to observe
-> State machines and pathfinding
-> Digital Prototype Decks should remain separate from the record of the physical prototype <!--Your entry here or N/A if not applicable for this entry-->
+> - Actors and their behaviors
+> - Sprites/models/armatures and their differences
+> - How perception is information an actor is allowed to observe
+> - State machines and pathfinding
+> - Digital Prototype Decks should remain separate from the record of the physical prototype <!--Your entry here or N/A if not applicable for this entry-->
 
 #### Free Thinking
 - Brainstorm or reflect on design ideas, architecture patterns, or potential improvements.
