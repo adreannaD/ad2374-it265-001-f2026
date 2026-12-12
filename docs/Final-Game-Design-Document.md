@@ -485,12 +485,11 @@ The game uses board-space occupancy checks to determine whether cards can be pla
 
 ### Target Hardware
 
-**Target Platform:** Windows PC.
+**Target Platform:** Windows PC and Web Browser
 
 **Input Device:** Mouse.
 
-The game is distributed as a standalone Windows executable with its required Unity runtime files and game data.
-
+Available as a standalone Windows executable with the required Unity runtime files and game data, as well as a Web build that runs directly in a web browser.
 The current version is designed for a widescreen desktop display.
 
 ### Development Hardware and Software (including game engine)
